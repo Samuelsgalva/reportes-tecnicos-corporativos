@@ -63,7 +63,7 @@ Conservar siempre la relación de aspecto natural (width: 100%; height: auto;).
 
 Añadir borde fino (1px solid #D4D4D8), subtítulo breve debajo de cada captura y pie de figura numerado (Figura 1., Figura 2....).
 
-Agrupar capturas de escritorio en cuadrículas de 2 columnas y capturas móviles verticales en filas de 3 columnas.
+Criterio de tamaño según legibilidad: evaluar cada captura antes de decidir su disposición. Una captura de escritorio con interfaz densa, texto pequeño o tablas no debe colocarse al lado de otra imagen ni reducirse hasta volverse ilegible; va sola a ancho completo o en una fila propia. Solo agrupar capturas en cuadrículas (escritorio en 2 columnas, móviles verticales en filas de 3 columnas) cuando a ese tamaño el contenido principal siga siendo legible: diálogos simples, pantallas con poco texto o pasos visuales claros. Si al agrupar una captura pierde legibilidad, separarla, usar menos columnas (2 o 1) o una fila por imagen. La legibilidad prevalece sobre la simetría de la cuadrícula.
 
 ## 4. Veracidad de los datos y referencias
 
